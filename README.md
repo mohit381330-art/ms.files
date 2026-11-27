@@ -13,7 +13,6 @@
 </p>
 
 ## 👨‍💻 About Me
-- 💻 Building responsive and interactive websites.
 - 🚀 Exploring backend development with **Node.js**.
 - 🧠 Improving programming skills with **C++ and Python**.
 - 📚 learning and building projects.
@@ -36,18 +35,6 @@
 <p align="center">
   <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel" />
 </p>
-
----
-
-
-
-
-## 💼 Services
-
-- 🌐 Web Development
-- 🎬 Video Editing
-- 📱 Responsive Website Design
-
 ---
 
 ## 📊 GitHub Statistics
