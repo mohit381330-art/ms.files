@@ -20,18 +20,23 @@
 
 🛠️ Tech Stack
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js&perline=3" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,react&perline=4" />
 </p>
+
 <p align="center">
   <img src="https://skillicons.dev/icons?i=nodejs,express&perline=2" />
 </p>
+
 <p align="center">
   <img src="https://skillicons.dev/icons?i=mongodb,mysql&perline=2" />
 </p>
+
 <p align="center">
   <img src="https://skillicons.dev/icons?i=cpp,python" />
 </p>
+
 🔧 Tools
+
 <p align="center">
   <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel" />
 </p>
